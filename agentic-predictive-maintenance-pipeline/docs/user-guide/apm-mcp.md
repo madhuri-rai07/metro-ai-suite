@@ -3,10 +3,14 @@ SPDX-FileCopyrightText: (C) 2026 Intel Corporation
 SPDX-License-Identifier: Apache-2.0
 -->
 
-# APM catalog MCP (initial increment)
+# APM Catalog MCP and Operator Skills
+
+This initial increment provides a read-only catalog MCP server and four operator
+skills for use-case selection, inspection execution, reasoning retrieval, and
+troubleshooting.
 
 The optional, harness-independent MCP server exposes a **repository catalog**,
-not live-instance discovery. It has no HTTP listener and makes no network
+not live-instance discovery or inspection execution tools. It has no HTTP listener and makes no network
 requests. It does not read `.env` files, models, datasets, or deployment state.
 Existing APM services and deployment commands are unchanged.
 
